@@ -1,0 +1,10 @@
+*.mat
+*.asv
+*.m~
+*.tmp
+*.log
+
+*.pdf
+
+.DS_Store
+Thumbs.db

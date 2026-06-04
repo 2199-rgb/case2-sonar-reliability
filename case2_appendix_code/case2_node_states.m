@@ -1,0 +1,13 @@
+function nodeState = case2_node_states(aState, bState)
+persistent stateMap
+if isempty(stateMap)
+    stateMap = uint8([ ...
+        1, 4, 2; ...
+        2, 6, 2; ...
+        3, 4, 5; ...
+        5, 5, 5]);
+end
+
+idx = sub2ind(size(stateMap), double(aState) + 1, double(bState) + 1);
+nodeState = stateMap(idx);
+end
